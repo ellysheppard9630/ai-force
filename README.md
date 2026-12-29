@@ -2,6 +2,8 @@
 
 **A human-led, multi-agent operating model for AI-assisted software delivery.**
 
+![Pixel-art diagram of The AI Force: discovery and design, specification and implementation, independent validation, and cross-functional knowledge management.](assets/ai-force-workflow.png)
+
 AI can generate code faster than people can review, test, and integrate it. Simply adding more coding agents doesn't necessarily mean software reaches customers faster or with better quality.
 
 The AI Force is my experiment in organizing specialized AI agents around the entire software delivery lifecycle, rather than treating code generation as the only opportunity for automation. The aim is better decisions upstream, independent validation downstream, and useful context that survives individual sessions.
